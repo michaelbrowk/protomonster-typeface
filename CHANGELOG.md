@@ -1,3 +1,18 @@
+# Protomonster 1.303
+
+12 December 2026
+
+Protomonster 1.303 improves spacing and combining marks in Latin and Cyrillic. It keeps the 400–700 weight axis, Medium 500 default and 430 glyphs.
+
+- Fixed mark placement on both M alternates with eyes in `ss01`.
+- Added 372 contextual spacing rules for adjacent accents on i, j and Cyrillic і.
+- Adjusted sidebearings on ł, đ, Ї, ї, Ī, ī, Ï, ï, Î and î. Preserved the 1.302 spacing corrections for accented pairs and punctuation after Cyrillic т. Matched Cyrillic ОТ to Latin OT.
+- Opened the gap between the two stems of ¶ in heavier weights and fixed a contour rounding issue in ¼.
+
+Release checks covered all 301 integer weights, 1,170,911 pair and weight combinations across seven weights, and 9,072 adjacent accent combinations. All eleven font exports rebuilt byte for byte.
+
+---
+
 # Protomonster 1.302
 
 6 November 2026. Local spacing fixes following the typography audit.
